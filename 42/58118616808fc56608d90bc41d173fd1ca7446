@@ -1,0 +1,22 @@
+crates/module-system/module-implementations/sov-uniqueness/src/nonces.rs
+  s_f695cc6477fe4f::t_2522c7a3b3b392 34-38
+  s_f695cc6477fe4f::t_06643f232645cb 12-16
+crates/module-system/module-implementations/sov-uniqueness/src/generations.rs
+  s_f695cc6477fe4f::t_d8f5df31b90c27 18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "4258118616808fc56608d90bc41d173fd1ca7446",
+  "prompts": {},
+  "sessions": {
+    "s_f695cc6477fe4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1f1902f-bd3b-4e93-a405-d87dc0bf0d0b",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
