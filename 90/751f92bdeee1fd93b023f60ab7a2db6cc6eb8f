@@ -1,0 +1,43 @@
+crates/module-system/sov-modules-api/src/runtime/capabilities/authorization.rs
+  s_47d144bb218a54::t_72d81730d4f4fd 46
+  s_47d144bb218a54::t_6a5bf14d025fa8 14
+crates/module-system/module-implementations/sov-uniqueness/src/nonces.rs
+  s_47d144bb218a54::t_6befc1f3944c89 1,11,14-19,29,32-37
+crates/module-system/sov-modules-api/src/tx_receipt.rs
+  s_47d144bb218a54::t_e1bc496efe5d44 77-129,139
+crates/module-system/module-implementations/sov-uniqueness/tests/integration/call_tests.rs
+  s_47d144bb218a54::t_644d505cc5071a 2
+  s_47d144bb218a54::t_57515b2a20e7d6 96
+crates/full-node/sov-sequencer/src/preferred/nonce_buffer_task.rs
+  s_47d144bb218a54::t_cf6d70f36cc381 986,994-999
+  s_47d144bb218a54::t_42452c71fd68e1 1612-1613
+  s_47d144bb218a54::t_b0e1660422d821 1339
+  s_47d144bb218a54::t_ea65d4ace56ae6 1611,1614
+  s_47d144bb218a54::t_0ba85d34091a6c 1685-1690,1696
+crates/module-system/module-implementations/sov-uniqueness/src/capabilities.rs
+  s_47d144bb218a54::t_2110b22fa9ab8f 3,23
+crates/module-system/module-implementations/sov-uniqueness/src/generations.rs
+  s_47d144bb218a54::t_d1f140cb4d4c65 2,13,27,29,40-45,50-55,73-74,76-78,81-82,91,93-94,97-100
+crates/module-system/sov-capabilities/src/lib.rs
+  s_47d144bb218a54::t_e4b7ff54f82a65 281
+crates/module-system/sov-modules-stf-blueprint/src/sequencer_mode/registered.rs
+  s_47d144bb218a54::t_dd2fb444872189 236
+crates/module-system/sov-modules-stf-blueprint/src/sequencer_mode/unregistered.rs
+  s_47d144bb218a54::t_9c050eb56b0145 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "90751f92bdeee1fd93b023f60ab7a2db6cc6eb8f",
+  "prompts": {},
+  "sessions": {
+    "s_47d144bb218a54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4bdc7d9-b220-4d52-9796-648d269968e9",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
