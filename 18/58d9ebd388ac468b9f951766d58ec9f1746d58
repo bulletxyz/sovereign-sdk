@@ -1,0 +1,19 @@
+crates/full-node/sov-sequencer/src/preferred/nonce_buffer_task.rs
+  s_f695cc6477fe4f::t_9be16afa432339 1603
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "1858d9ebd388ac468b9f951766d58ec9f1746d58",
+  "prompts": {},
+  "sessions": {
+    "s_f695cc6477fe4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1f1902f-bd3b-4e93-a405-d87dc0bf0d0b",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
