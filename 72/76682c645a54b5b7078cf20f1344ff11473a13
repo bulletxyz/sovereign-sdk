@@ -1,0 +1,29 @@
+crates/module-system/module-implementations/sov-uniqueness/tests/integration/call_tests.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 96-98
+crates/module-system/module-implementations/sov-uniqueness/src/capabilities.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 3-5
+crates/full-node/sov-sequencer/src/preferred/nonce_buffer_task.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 1339-1344
+crates/full-node/sov-sequencer/src/preferred/block_executor.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 98-102
+crates/module-system/sov-modules-stf-blueprint/src/sequencer_mode/registered.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 235
+crates/module-system/module-implementations/sov-uniqueness/src/generations.rs
+  s_f695cc6477fe4f::t_6c64f1979dd887 2-4,42-43,77-79,81-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "7276682c645a54b5b7078cf20f1344ff11473a13",
+  "prompts": {},
+  "sessions": {
+    "s_f695cc6477fe4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1f1902f-bd3b-4e93-a405-d87dc0bf0d0b",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
