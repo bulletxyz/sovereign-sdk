@@ -1,0 +1,19 @@
+crates/full-node/sov-sequencer/src/preferred/block_executor.rs
+  s_f695cc6477fe4f::t_f7c6bf53fb4924 98-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "f910f18144f0aa721a87fca660a9f14276981886",
+  "prompts": {},
+  "sessions": {
+    "s_f695cc6477fe4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1f1902f-bd3b-4e93-a405-d87dc0bf0d0b",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
