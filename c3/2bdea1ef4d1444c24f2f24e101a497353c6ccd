@@ -1,0 +1,44 @@
+crates/full-node/sov-sequencer/src/preferred/block_executor.rs
+  s_d7c67e8ae9d040::t_68d405416aa734 16-18
+  s_d7c67e8ae9d040::t_711541f5b50d4f 98-101
+crates/module-system/sov-modules-api/src/tx_receipt.rs
+  s_d7c67e8ae9d040::t_aba4ca4bd96186 123,129-130
+  s_d7c67e8ae9d040::t_3614da34ec025c 141-142,147-162
+  s_d7c67e8ae9d040::t_b7a4ece6588d05 78-95
+crates/module-system/module-implementations/sov-uniqueness/src/nonces.rs
+  s_d7c67e8ae9d040::t_0f91fedec8fd78 2-3
+  s_d7c67e8ae9d040::t_ec38cd179420bb 18,41
+  s_d7c67e8ae9d040::t_f4863612e46940 25
+  s_d7c67e8ae9d040::t_c544997dc3425d 1,4
+crates/full-node/sov-sequencer/src/preferred/nonce_buffer_task.rs
+  s_d7c67e8ae9d040::t_d005f9851e58f3 989-995,1006
+  s_d7c67e8ae9d040::t_5e16b1724b6d8a 1352
+  s_d7c67e8ae9d040::t_f5eb3356601666 5-6
+  s_d7c67e8ae9d040::t_bb20ced4fb4c33 1717
+  s_d7c67e8ae9d040::t_03d707634d5723 1613,1618-1625,1634-1641
+crates/module-system/module-implementations/sov-uniqueness/src/generations.rs
+  s_d7c67e8ae9d040::t_6b95f797d0c1b3 19
+  s_d7c67e8ae9d040::t_a46512dccfd6a6 30
+  s_d7c67e8ae9d040::t_8f2eb5c93dc226 32
+  s_d7c67e8ae9d040::t_2bdb63cf386332 103-105
+  s_d7c67e8ae9d040::t_43b980d80bcf9c 3
+  s_d7c67e8ae9d040::t_6d230494353316 78,82-84,86,89-93
+crates/module-system/sov-modules-api/src/common/error.rs
+  s_d7c67e8ae9d040::t_54ad4f14e75435 103-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "c32bdea1ef4d1444c24f2f24e101a497353c6ccd",
+  "prompts": {},
+  "sessions": {
+    "s_d7c67e8ae9d040": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb74f778-59de-4fdb-92fb-e205229957d5",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Tristan <34117851+0xtristan@users.noreply.github.com>"
+    }
+  }
+}
